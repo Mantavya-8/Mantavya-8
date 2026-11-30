@@ -2,6 +2,8 @@
 
 I build security tools and document findings from hands-on lab work. My recent projects cover vulnerability management and security event monitoring.
 
+[LinkedIn](https://www.linkedin.com/in/mantavya-patel008/)
+
 ## Skills
 
 Python, Flask, SQLite, Nmap, Wireshark, vulnerability triage, and security reporting.
