@@ -9,4 +9,3 @@ Python, Flask, SQLite, Nmap, Wireshark, vulnerability triage, and security repor
 ## Featured projects
 
 - [NetGuard](https://github.com/Mantavya-8/NetGuard) — A Windows-first vulnerability management workspace for asset inventory, risk prioritization, remediation, and reporting.
-- [SentinelGuard](https://github.com/Mantavya-8/SentinelGuard) — A Windows-first mini SIEM for log ingestion, detection, and incident workflows.
